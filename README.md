@@ -1,5 +1,7 @@
 Project Description:
 
+<Ojo: La investigación sobre la que se basa la apliación Ayni, se encuentra en esta página en el documento pdf llamado 'Trueque digital'. Este es el artículo ''Agent-Based Model and Machine Learning for the Analysis of Barter Regulated by Lotka-Volterra Equations in an Artificial Society publicado 'Advances in Artificial Intelligence' (2024)>
+
 This project utilizes agent-based models to simulate a society engaged in digital barter, governed by the Lotka-Volterra equations (LV). The models aim to capture the dynamics of goods and services exchange within this digital barter system.
 
 Description of Files
